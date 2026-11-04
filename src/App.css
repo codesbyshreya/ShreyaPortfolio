@@ -82,12 +82,10 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background: radial-gradient(
-    circle at 35% 30%,
-    #a78bfa,
-    #6d28d9 55%,
-    #211438
-  );
+  background: radial-gradient(circle at 35% 30%,
+      #a78bfa,
+      #6d28d9 55%,
+      #211438);
   box-shadow:
     0 0 50px rgba(139, 92, 246, 0.35),
     inset -15px -15px 35px rgba(0, 0, 0, 0.3);
@@ -161,18 +159,24 @@
 }
 
 @keyframes orbFloat {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0);
   }
+
   50% {
     transform: translateY(-12px);
   }
 }
 
 @keyframes tagFloat {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0);
   }
+
   50% {
     transform: translateY(-9px);
   }
@@ -338,7 +342,7 @@
   border-radius: 16px;
   overflow: hidden;
   box-shadow: 0 25px 70px rgba(0, 0, 0, 0.4),
-              0 0 45px rgba(139, 92, 246, 0.12);
+    0 0 45px rgba(139, 92, 246, 0.12);
   backdrop-filter: blur(20px);
   transform: rotate(-3deg);
 }
@@ -636,7 +640,9 @@
 }
 
 @keyframes skillsFloat {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0);
   }
 
@@ -812,7 +818,7 @@
   margin-bottom: 12px;
 }
 
-.experience-heading > p:last-child {
+.experience-heading>p:last-child {
   color: #aaa3b8;
   font-size: 15px;
 }
@@ -847,7 +853,7 @@
   margin-bottom: 12px;
 }
 
-.experience-heading > p:last-child {
+.experience-heading>p:last-child {
   color: #aaa3b8;
   font-size: 15px;
   line-height: 1.8;
@@ -871,11 +877,9 @@
   left: 12.5%;
   right: 12.5%;
   height: 2px;
-  background: linear-gradient(
-    to right,
-    #8b5cf6,
-    rgba(167, 139, 250, 0.25)
-  );
+  background: linear-gradient(to right,
+      #8b5cf6,
+      rgba(167, 139, 250, 0.25));
 }
 
 /* Individual experience */
@@ -916,11 +920,9 @@
   border: 1px solid rgba(167, 139, 250, 0.2);
   border-radius: 12px;
   background:
-    linear-gradient(
-      145deg,
+    linear-gradient(145deg,
       rgba(139, 92, 246, 0.09),
-      transparent 65%
-    ),
+      transparent 65%),
     #191823;
   transition: transform 0.3s ease,
     border-color 0.3s ease;
@@ -936,6 +938,7 @@
   font-size: 10px;
   letter-spacing: 1.5px;
   font-weight: 600;
+  margin-left: 16px;
 }
 
 .experience-panel h3 {
@@ -956,6 +959,28 @@
   color: #aaa3b8;
   font-size: 13px;
   line-height: 1.8;
+}
+
+.experience-status {
+  display: inline-block;
+  font-size: 0.65rem;
+  letter-spacing: 1px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+.experience-status.current {
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.15);
+  border: 1px solid rgba(139, 92, 246, 0.35);
+}
+
+.experience-status.previous {
+  color: #aaa3b8;
+  background: rgba(170, 163, 184, 0.1);
+  border: 1px solid rgba(170, 163, 184, 0.2);
 }
 
 /* TABLET */
@@ -1133,11 +1158,9 @@
   padding: 55px;
   border: 1px solid rgba(167, 139, 250, 0.3);
   background:
-    radial-gradient(
-      circle at 85% 15%,
+    radial-gradient(circle at 85% 15%,
       rgba(139, 92, 246, 0.22),
-      transparent 35%
-    ),
+      transparent 35%),
     linear-gradient(135deg, #17151f, #211a32);
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
   transition: transform 0.4s ease, border-color 0.4s ease;
@@ -1300,7 +1323,7 @@
   }
 }
 
-  @media (max-width: 600px) {
+@media (max-width: 600px) {
   .tech-icon {
     width: 65px;
     height: 65px;
@@ -1378,7 +1401,9 @@
 }
 
 @keyframes aboutFloat {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0);
   }
 
@@ -1437,7 +1462,9 @@
 }
 
 @keyframes projectsFloat {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0);
   }
 
@@ -1513,7 +1540,9 @@
 }
 
 @keyframes experienceFloat {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0);
   }
 
@@ -1542,8 +1571,8 @@
   isolation: isolate;
 }
 
-.contact-content > p,
-.contact-content > h2,
+.contact-content>p,
+.contact-content>h2,
 .contact-links {
   position: relative;
   z-index: 2;
@@ -1589,7 +1618,9 @@
 }
 
 @keyframes contactFloat {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0);
   }
 

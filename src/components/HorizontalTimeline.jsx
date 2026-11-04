@@ -2,6 +2,7 @@
 const experiences = [
     {
         number: '01',
+        status: 'CURRENT',
         category: 'EVENT OPERATIONS',
         role: 'OC — Operating Team',
         organisation: 'AXIOS EDIC',
@@ -10,6 +11,7 @@ const experiences = [
     },
     {
         number: '02',
+        status: 'CURRENT',
         category: 'STUDENT LEADERSHIP',
         role: 'Secretary Associate',
         organisation: 'SORT',
@@ -18,6 +20,7 @@ const experiences = [
     },
     {
         number: '03',
+        status: 'PREVIOUS',
         category: 'PUBLICATION',
         role: 'Publication Working Committee',
         organisation: 'ISTE',
@@ -26,6 +29,7 @@ const experiences = [
     },
     {
         number: '04',
+        status: 'PREVIOUS',
         category: 'PUBLICATION',
         role: 'Publication Working Committee',
         organisation: 'Green Club',
@@ -60,6 +64,9 @@ function HorizontalTimeline() {
                             </div>
 
                             <div className="experience-panel">
+                                <span className={`experience-status ${item.status.toLowerCase()}`}>
+                                    {item.status}
+                                </span>
 
                                 <span className="timeline-category">
                                     {item.category}
