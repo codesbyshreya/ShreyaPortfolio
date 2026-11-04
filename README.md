@@ -10,9 +10,8 @@ I enjoy exploring technology, solving problems, and turning ideas into functiona
 
 ## Tech Stack
 
-**Frontend:** React, JavaScript, HTML, CSS
-
-**Tools:** Git, GitHub, VS Code
+- **Frontend:** React, JavaScript, HTML, CSS
+- **Tools:** Git, GitHub, VS Code
 
 ## What's Inside
 
