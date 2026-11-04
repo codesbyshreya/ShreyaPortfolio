@@ -1,4 +1,4 @@
-# Shreya's Portfolio
+# My Portfolio
 
 A personal portfolio showcasing my journey as a Computer Engineering student, the projects I've built, the technologies I've explored, and my experiences beyond academics.
 
